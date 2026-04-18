@@ -1,6 +1,6 @@
 ---
-name: karpathy-project-wiki
-description: "Build and maintain a persistent Karpathy Project Wiki — an auto-updating knowledge base for your codebase based on Andrej Karpathy's LLM Wiki pattern. TRIGGER when: user modifies project files (code, configs, docs), adds new modules, refactors architecture, merges PRs, asks about project architecture ('how does auth work', 'what's the data flow', 'where is X implemented', 'explain this module', 'what patterns does this project use'), or requests a documentation health check ('is the wiki up to date', 'check the docs', 'find undocumented code'). Also triggers when git shows changes since last wiki update. DO NOT TRIGGER when: user wants a general research wiki on external topics (use karpathy-wiki instead), asks to read a single specific file, or asks general programming questions unrelated to this project."
+name: digital-flowerbed
+description: "Build and maintain a persistent Karpathy Project Wiki — an auto-updating knowledge base for your codebase based on Andrej Karpathy's LLM Wiki pattern. TRIGGER when: user modifies project files (code, configs, docs), adds new modules, refactors architecture, merges PRs, asks about project architecture ('how does auth work', 'what's the data flow', 'where is X implemented', 'explain this module', 'what patterns does this project use'), or requests a documentation health check ('is the wiki up to date', 'check the docs', 'find undocumented code'). Also triggers when git shows changes since last wiki update. DO NOT TRIGGER when: user wants a general research wiki on external topics (use digital-garden instead), asks to read a single specific file, or asks general programming questions unrelated to this project."
 ---
 
 # Karpathy Project Wiki
@@ -19,7 +19,7 @@ Does wiki/ exist in the project?
 │   └─ Major refactor or new module added? → Run INGEST (structural)
 ```
 
-## How this differs from karpathy-wiki
+## How this differs from digital-garden
 
 - **No raw/ directory** — the codebase IS the source material
 - **Entity pages** = services, modules, APIs, database models, config files

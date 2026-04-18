@@ -6,7 +6,7 @@ Instead of re-deriving answers from raw documents every time (RAG), the LLM incr
 
 ## Skills
 
-### `karpathy-wiki` — General-Purpose Knowledge Base
+### `digital-garden` — General-Purpose Knowledge Base
 
 For research, learning, and personal knowledge management. You drop sources (articles, papers, notes) into `raw/`, the LLM builds and maintains a wiki.
 
@@ -15,7 +15,7 @@ For research, learning, and personal knowledge management. You drop sources (art
 - Asking synthesis questions ("compare A and B", "what do we know about X")
 - Requesting health checks ("lint the wiki", "find gaps")
 
-### `karpathy-project-wiki` — Project Documentation
+### `digital-flowerbed` — Project Documentation
 
 For codebases. The LLM reads your source code, docs, and git history, then builds a living wiki that stays current as the code evolves. You write code, the LLM writes the docs.
 
@@ -30,10 +30,10 @@ Copy the skill folder to your Claude Code skills directory:
 
 ```bash
 # General-purpose wiki
-cp -r karpathy-wiki ~/.claude/skills/wiki
+cp -r digital-garden ~/.claude/skills/wiki
 
 # Project wiki
-cp -r karpathy-project-wiki ~/.claude/skills/project-wiki
+cp -r digital-flowerbed ~/.claude/skills/project-wiki
 ```
 
 ## Usage

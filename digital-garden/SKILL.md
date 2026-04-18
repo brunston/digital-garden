@@ -1,6 +1,6 @@
 ---
-name: karpathy-wiki
-description: "Build and maintain a persistent Karpathy Wiki — a compounding knowledge base of interlinked markdown files based on Andrej Karpathy's LLM Wiki pattern. TRIGGER when: user adds sources to raw/ (articles, papers, notes, images), pastes content to ingest, says 'add to wiki' or 'ingest this', asks synthesis questions ('what do we know about X', 'compare A and B', 'summarize research on Y', 'how does X relate to Y'), or requests a health check ('lint the wiki', 'check for inconsistencies', 'find gaps'). Also triggers when raw/ has unprocessed files. DO NOT TRIGGER when: user asks about project source code or architecture (use karpathy-project-wiki instead), wants simple file operations, or asks general questions unrelated to a wiki."
+name: digital-garden
+description: "Build and maintain a persistent Karpathy Wiki — a compounding knowledge base of interlinked markdown files based on Andrej Karpathy's LLM Wiki pattern. TRIGGER when: user adds sources to raw/ (articles, papers, notes, images), pastes content to ingest, says 'add to wiki' or 'ingest this', asks synthesis questions ('what do we know about X', 'compare A and B', 'summarize research on Y', 'how does X relate to Y'), or requests a health check ('lint the wiki', 'check for inconsistencies', 'find gaps'). Also triggers when raw/ has unprocessed files. DO NOT TRIGGER when: user asks about project source code or architecture (use digital-flowerbed instead), wants simple file operations, or asks general questions unrelated to a wiki."
 ---
 
 # Karpathy Wiki
